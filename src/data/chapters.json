@@ -18,24 +18,7 @@
     "city": "Gwalior",
     "name": "GDG Gwalior",
     "url": "https://gdg.community.dev/gdg-gwalior/",
-    "events": [
-      {
-        "title": "DEVFEST GWALIOR 2026",
-        "start_date": "2026-12-26T03:30:00Z",
-        "end_date": "2026-12-26T12:00:00Z",
-        "url": "https://gdg.community.dev/e/m5c3bj/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "Career Development",
-          "Community Building",
-          "Conference",
-          "DevFest",
-          "Networking",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",
@@ -196,18 +179,7 @@
     "city": "Visakhapatnam",
     "name": "GDG Vizag",
     "url": "https://gdg.community.dev/gdg-vizag/",
-    "events": [
-      {
-        "title": "DevFest Vizag 2026",
-        "start_date": "2026-12-26T03:30:00Z",
-        "end_date": "2026-12-26T11:00:00Z",
-        "url": "https://gdg.community.dev/e/m4gqwe/",
-        "type": "In person",
-        "tags": [
-          "DevFest"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",
@@ -228,19 +200,7 @@
     "city": "Chennai",
     "name": "GDG Cloud Chennai",
     "url": "https://gdg.community.dev/gdg-cloud-chennai/",
-    "events": [
-      {
-        "title": "Cloud Startup Story - Dec 2026 meetup",
-        "start_date": "2026-12-26T11:30:00Z",
-        "end_date": "2026-12-26T12:30:00Z",
-        "url": "https://gdg.community.dev/e/m2szte/",
-        "type": "Virtual",
-        "tags": [
-          "Google Cloud",
-          "Tech Talk / Meetup"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",
@@ -362,29 +322,7 @@
     "city": "Udaipur",
     "name": "GDG Udaipur",
     "url": "https://gdg.community.dev/gdg-udaipur/",
-    "events": [
-      {
-        "title": "DevFest Udaipur 2026",
-        "start_date": "2026-12-26T03:00:00Z",
-        "end_date": "2026-12-26T14:30:00Z",
-        "url": "https://gdg.community.dev/e/mydqwx/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - AI Studio",
-          "AI - Gemini",
-          "AI - Gemini Enterprise Agent Platform",
-          "AI - Gemma",
-          "Conference",
-          "DevFest",
-          "Google Cloud",
-          "Tech Talk / Meetup",
-          "UX / UI Design",
-          "Web",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -405,28 +343,7 @@
     "city": "Jalandhar",
     "name": "GDG Jalandhar",
     "url": "https://gdg.community.dev/gdg-jalandhar/",
-    "events": [
-      {
-        "title": "Bring Your Own Agent, Bring Your Own Problem | GDG Jalandhar",
-        "start_date": "2026-12-26T05:30:00Z",
-        "end_date": "2026-12-26T08:30:00Z",
-        "url": "https://gdg.community.dev/e/mp2njk/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - AI Studio",
-          "AI - Gemini",
-          "Build with AI",
-          "Firebase",
-          "Flutter",
-          "Google Cloud",
-          "Networking",
-          "Tech Talk / Meetup",
-          "Web",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -644,20 +561,7 @@
     "city": "Aurangabad",
     "name": "GDG Aurangabad",
     "url": "https://gdg.community.dev/gdg-aurangabad/",
-    "events": [
-      {
-        "title": "GDG DevFest Chh. Sambhajinagar 2026",
-        "start_date": "2026-12-26T03:30:00Z",
-        "end_date": "2026-12-26T11:30:00Z",
-        "url": "https://gdg.community.dev/e/m9ahnd/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "Conference",
-          "DevFest"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",
