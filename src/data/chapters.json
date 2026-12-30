@@ -209,7 +209,20 @@
     "city": "Jaipur",
     "name": "GDG Jaipur",
     "url": "https://gdg.community.dev/gdg-jaipur/",
-    "events": []
+    "events": [
+      {
+        "title": "Beyond Coding: Build Your Personal AI Assistant with Google Antigravity",
+        "start_date": "2026-12-30T14:30:00Z",
+        "end_date": "2026-12-30T16:00:00Z",
+        "url": "https://gdg.community.dev/e/mcqxww/",
+        "type": "Virtual",
+        "tags": [
+          "AI",
+          "Google Cloud",
+          "Tech Talk / Meetup"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",
@@ -267,7 +280,6 @@
         "type": "In person",
         "tags": [
           "AI - Gemini",
-          "Build with AI",
           "Conference",
           "DevFest",
           "Workshop / hands-on session"
@@ -559,7 +571,21 @@
     "city": "Gandhinagar",
     "name": "GDG Cloud Gandhinagar",
     "url": "https://gdg.community.dev/gdg-cloud-gandhinagar/",
-    "events": []
+    "events": [
+      {
+        "title": "Dev-o-lution 2027 | GDG on Campus DAU x GDG Cloud Gandhinagar",
+        "start_date": "2027-01-17T04:30:00Z",
+        "end_date": "2027-01-17T11:30:00Z",
+        "url": "https://gdg.community.dev/e/m5t44v/",
+        "type": "In person",
+        "tags": [
+          "AI",
+          "Conference",
+          "Google Cloud",
+          "Web"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG Cloud",
